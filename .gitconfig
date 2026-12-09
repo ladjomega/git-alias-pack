@@ -1,0 +1,3 @@
+# Entry point. Include this file from ~/.gitconfig.
+[include]
+	path = git/aliases.gitconfig
