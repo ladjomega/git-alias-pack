@@ -1,0 +1,13 @@
+# Short aliases for everyday Git work.
+[alias]
+	st = status --short --branch
+	co = checkout
+	sw = switch
+	br = branch --sort=-committerdate --format='%(refname:short) %(committerdate:relative)'
+	lg = log --oneline --graph --decorate -20
+	last = log -1 --stat
+	unstage = reset HEAD --
+	amend = commit --amend --no-edit
+	wip = !git add -A && git commit -m 'wip: checkpoint'
+	cleanup = !git branch --merged | grep -v '[*]' | xargs -r git branch -d
+	pushf = push --force-with-lease
