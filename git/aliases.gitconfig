@@ -11,3 +11,4 @@
 	wip = !git add -A && git commit -m 'wip: checkpoint'
 	cleanup = !git branch --merged | grep -v '[*]' | xargs -r git branch -d
 	pushf = push --force-with-lease
+	guard = !./bin/git-force-guard.sh
